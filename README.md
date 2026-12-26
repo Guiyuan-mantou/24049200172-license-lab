@@ -103,17 +103,9 @@ python -m unittest discover -s tests -t . -v
 - `compliance-analysis.md`：开放目标、候选许可证比较、最终 MIT 选择及陌生人测试。
 - 依赖：Python 标准库；当前版本未引入第三方代码、图片、字体或数据。
 
-## 如何贡献
-
-欢迎通过 Issue 反馈问题和需求，通过 Pull Request 提交修复或改进：
-
-1. 先搜索已有 Issue，避免重复。
-2. Issue 中说明使用场景、输入文件名、预期结果和实际结果。
-3. 修改代码时尽量补充对应测试，并保持 README 与实际行为一致。
-4. 不要在 Issue 或仓库中上传账号密码、访问令牌、个人隐私或未授权资料。
 
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)。选择 MIT 的理由和许可证比较过程见 [compliance-analysis.md](compliance-analysis.md)。
 
-当前版本未引入第三方素材；仅使用 Python 标准库，因此没有 `THIRD_PARTY_NOTICES.md`。
+当前版本未引入第三方素材；仅使用 Python 标准库。
